@@ -6,11 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Solstice Supply | Home</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
 
     <!-- Header and Navigation -->
-    <header>
+    <header class="site-header">
         <nav class="navbar">
             <a href="#" class="logo">SOLSTICE SUPPLY</a>
 
@@ -24,18 +25,21 @@
         </nav>
     </header>
 
-    <main>
+    <main id="top">
 
         <!-- Hero Section -->
         <section class="hero" id="home">
 
             <section class="hero-copy">
                 <p class="eyebrow">MADE FOR EVERYDAY LIVING</p>
+
                 <h1>Bring warmth into your everyday.</h1>
+
                 <p class="hero-text">
                     Discover beautiful home essentials designed to make
                     your everyday moments more special.
                 </p>
+
                 <a href="#products" class="button">Explore Collection</a>
             </section>
 
@@ -49,6 +53,7 @@
 
         <!-- Products Section -->
         <section class="products" id="products">
+
             <header class="section-heading">
                 <p class="eyebrow">OUR COLLECTION</p>
                 <h2>Discover Our Products</h2>
@@ -57,40 +62,60 @@
 
             <section class="product-grid">
 
-                <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=700"
-                        alt="Handcrafted ceramic coffee mug">
+                <!-- Product 1 -->
+               <article class="product-card flex flex-col h-full rounded-2xl p-4 shadow-md"></article>
+                    <div class="product-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=700"
+                            alt="Handcrafted ceramic coffee mug">
+                        <span class="sale-badge">SALE</span>
+                    </div>
+
                     <h3>Clay Coffee Mug</h3>
                     <p>A beautiful mug for your morning coffee.</p>
                     <p class="price">₹499</p>
                     <button type="button">Add to cart</button>
                 </article>
 
+                <!-- Product 2 -->
                 <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700"
-                        alt="Amber scented candle on a table">
+                    <div class="product-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700"
+                            alt="Amber scented candle on a table">
+                        <span class="sale-badge">SALE</span>
+                    </div>
+
                     <h3>Amber Glow Candle</h3>
                     <p>A relaxing fragrance for peaceful evenings.</p>
                     <p class="price">₹699</p>
                     <button type="button">Add to cart</button>
                 </article>
 
+                <!-- Product 3 -->
                 <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700"
-                        alt="Natural woven basket for home storage">
+                    <div class="product-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700"
+                            alt="Natural woven basket for home storage">
+                        <span class="sale-badge">SALE</span>
+                    </div>
+
                     <h3>Natural Woven Basket</h3>
                     <p>A stylish way to organise your space.</p>
                     <p class="price">₹899</p>
                     <button type="button">Add to cart</button>
                 </article>
 
+                <!-- Product 4 -->
                 <article class="product-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=700"
-                        alt="Soft neutral cushion on a sofa">
+                    <div class="product-media">
+                        <img
+                            src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=700"
+                            alt="Soft neutral cushion on a sofa">
+                        <span class="sale-badge">SALE</span>
+                    </div>
+
                     <h3>Cloud Soft Cushion</h3>
                     <p>Add comfort and warmth to your home.</p>
                     <p class="price">₹799</p>
@@ -135,9 +160,16 @@
             </ul>
         </nav>
 
-        <p class="copyright">© 2026 Solstice Supply. All rights reserved.</p>
+        <p class="copyright">
+            © 2026 Solstice Supply. All rights reserved.
+        </p>
 
     </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top" aria-label="Back to top"></a>
+        ↑
+    </a>
 
 </body>
 </html>
