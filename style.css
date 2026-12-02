@@ -1,5 +1,6 @@
 
-/* General Styling */
+/* GENERAL STYLING */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,26 +13,37 @@ body {
     background-color: #fffdf8;
 }
 
-/* Navigation Bar */
-.navbar {
-    display: flex;
-    align-items: center;
-    padding: 25px 7%;
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* NAVIGATION BAR */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
     background-color: #fffdf8;
 }
 
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 20px 5%;
+}
+
 .logo {
-    font-size: 22px;
+    font-size: 20px;
     font-weight: bold;
     color: #29382f;
     text-decoration: none;
 }
 
 .nav-links {
-    display: flex;
-    gap: 35px;
+    display: none;
     list-style: none;
-    margin-left: 60px;
+    gap: 25px;
 }
 
 .nav-links a,
@@ -45,14 +57,16 @@ body {
     font-weight: bold;
 }
 
-/* Hero Section */
+/* HERO SECTION - MOBILE FIRST */
+
 .hero {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas: "copy art";
-    align-items: center;
-    gap: 50px;
-    padding: 80px 7%;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "copy"
+        "art";
+    gap: 25px;
+    padding: 110px 5% 45px;
     background-color: #edf0e8;
 }
 
@@ -66,7 +80,7 @@ body {
 
 .hero-art img {
     width: 100%;
-    height: 420px;
+    height: 280px;
     object-fit: cover;
 }
 
@@ -75,43 +89,43 @@ body {
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 2px;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 
 .hero h1 {
-    font-size: 55px;
-    line-height: 1.15;
-    margin-bottom: 20px;
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 18px;
 }
 
 .hero-text {
     color: #68736c;
     line-height: 1.8;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
 }
 
 .button {
     display: inline-block;
-    padding: 15px 25px;
+    padding: 14px 22px;
     background-color: #29382f;
     color: white;
     text-decoration: none;
     border-radius: 4px;
 }
 
-/* Products Section */
+/* PRODUCTS SECTION */
+
 .products {
-    padding: 80px 7%;
-    background-color: #fffdf8;
+    padding: 55px 5%;
 }
 
 .section-heading {
     text-align: center;
-    margin-bottom: 45px;
+    margin-bottom: 35px;
 }
 
 .section-heading h2 {
-    font-size: 36px;
+    font-size: 30px;
     margin-bottom: 15px;
 }
 
@@ -121,21 +135,44 @@ body {
 
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 25px;
 }
 
 .product-card {
-    padding: 15px;
+    padding: 18px;
     background-color: #f4f2eb;
     text-align: center;
 }
 
-.product-card img {
+/* PRODUCT IMAGES */
+
+.product-media {
+    position: relative;
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.product-media img {
     width: 100%;
     height: 230px;
     object-fit: cover;
-    margin-bottom: 18px;
+    margin-bottom: 0;
+}
+
+/* SALE BADGE */
+
+.sale-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background-color: #a76c4f;
+    color: white;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 3px;
 }
 
 .product-card h3 {
@@ -159,17 +196,19 @@ body {
     color: white;
     border: none;
     cursor: pointer;
+    margin-top: auto;
 }
 
-/* Promotional Section */
+/* PROMOTIONAL SECTION */
+
 .promo {
-    padding: 75px 20px;
+    padding: 60px 20px;
     text-align: center;
     background-color: #dce5d7;
 }
 
 .promo h2 {
-    font-size: 35px;
+    font-size: 30px;
     margin-bottom: 15px;
 }
 
@@ -177,12 +216,13 @@ body {
     margin-bottom: 25px;
 }
 
-/* Footer */
+/* FOOTER - MOBILE FIRST */
+
 .footer {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: 40px;
-    padding: 60px 7% 25px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 45px 7% 25px;
     background-color: #29382f;
     color: white;
 }
@@ -209,7 +249,66 @@ body {
 }
 
 .copyright {
-    grid-column: 1 / -1;
     padding-top: 20px;
     border-top: 1px solid #667168;
+}
+
+/* BACK TO TOP BUTTON */
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background-color: #29382f;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    border-radius: 50%;
+    z-index: 100;
+}
+
+/* TABLET - 600px AND ABOVE */
+
+@media (min-width: 600px) {
+
+    .footer {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+
+    .copyright {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* DESKTOP - 900px AND ABOVE */
+
+@media (min-width: 900px) {
+
+    .nav-links {
+        display: flex;
+        margin-left: 60px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "copy art";
+        align-items: center;
+        gap: 50px;
+        padding: 80px 7%;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero-art img {
+        height: 420px;
+    }
+
 }
